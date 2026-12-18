@@ -191,38 +191,37 @@ Frontend URL:
 ## Screenshots
 
 ### 1. Homepage
-![Homepage](screenshots/01-Homepage.png)
+![Homepage](screenshots/01-Homepage.png.png)
 
 ### 2. Featured Products
-![Featured Products](screenshots/02-Featured-Products.png)
+![Featured Products](screenshots/02-Featured-Products.png.png)
 
 ### 3. Marketplace
-![Marketplace](screenshots/03-Marketplace-Products.png)
+![Marketplace](screenshots/03-Marketplace-Products.png.png)
 
 ### 4. Farmer Dashboard
-![Farmer Dashboard](screenshots/04-Farmer-Dashboard.png)
+![Farmer Dashboard](screenshots/04-Farmer-Dashboard.png.png)
 
 ### 5. Manage Products
-![Manage Products](screenshots/05-Manage-Products.png)
+![Manage Products](screenshots/05-Manage-Products.png.png)
 
 ### 6. Add Product Form
-![Add Product Form](screenshots/06-Add-Product-Form.png)
+![Add Product Form](screenshots/06-Add-Product-Form.png.png)
 
 ### 7. Add Product Details
-![Add Product Details](screenshots/07-Add-Product-Details.png)
+![Add Product Details](screenshots/07-Add-Product-Details.png.png)
 
 ### 8. Customer Dashboard
-![Customer Dashboard](screenshots/08-Customer-Dashboard.png)
+![Customer Dashboard](screenshots/08-Customer-Dashboard.png.png)
 
 ### 9. Customer Orders
-![Customer Orders](screenshots/09-Customer-Orders.png)
+![Customer Orders](screenshots/09-Customer-Orders.png.png)
 
 ### 10. Land Marketplace
-![Land Marketplace](screenshots/10-Land-Marketplace.png)
+![Land Marketplace](screenshots/10-Land-Marketplace.png.png)
 
 ### 11. Admin Dashboard
-![Admin Dashboard](screenshots/11-Admin-Dashboard.png)
----
+![Admin Dashboard](screenshots/11-Admin-Dashboard.png.png)
 
 ## 🔐 Security & Authentication
 
