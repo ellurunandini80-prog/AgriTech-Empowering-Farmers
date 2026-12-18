@@ -188,24 +188,40 @@ Frontend URL:
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
-Explore the application's main modules:
+### 1. Homepage
+![Homepage](screenshots/01-Homepage.png)
 
-| Module | Screenshot |
-|---|---|
-| Homepage | `screenshots/01-Homepage.png` |
-| Featured Products | `screenshots/02-Featured-Products.png` |
-| Marketplace | `screenshots/03-Marketplace-Products.png` |
-| Farmer Dashboard | `screenshots/04-Farmer-Dashboard.png` |
-| Manage Products | `screenshots/05-Manage-Products.png` |
-| Add Product | `screenshots/06-Add-Product-Form.png` |
-| Add Product Details | `screenshots/07-Add-Product-Details.png` |
-| Customer Dashboard | `screenshots/08-Customer-Dashboard.png` |
-| Customer Orders | `screenshots/09-Customer-Orders.png` |
-| Land Marketplace | `screenshots/10-Land-Marketplace.png` |
-| Admin Dashboard | `screenshots/11-Admin-Dashboard.png` |
+### 2. Featured Products
+![Featured Products](screenshots/02-Featured-Products.png)
 
+### 3. Marketplace
+![Marketplace](screenshots/03-Marketplace-Products.png)
+
+### 4. Farmer Dashboard
+![Farmer Dashboard](screenshots/04-Farmer-Dashboard.png)
+
+### 5. Manage Products
+![Manage Products](screenshots/05-Manage-Products.png)
+
+### 6. Add Product Form
+![Add Product Form](screenshots/06-Add-Product-Form.png)
+
+### 7. Add Product Details
+![Add Product Details](screenshots/07-Add-Product-Details.png)
+
+### 8. Customer Dashboard
+![Customer Dashboard](screenshots/08-Customer-Dashboard.png)
+
+### 9. Customer Orders
+![Customer Orders](screenshots/09-Customer-Orders.png)
+
+### 10. Land Marketplace
+![Land Marketplace](screenshots/10-Land-Marketplace.png)
+
+### 11. Admin Dashboard
+![Admin Dashboard](screenshots/11-Admin-Dashboard.png)
 ---
 
 ## 🔐 Security & Authentication
